@@ -12,7 +12,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Find a TRUSCREN Agent in Ghana — Authorised Screen Sellers &amp; Stockists | TRUSCREN Africa</title>
-  <meta name="description" content="Find your nearest TRUSCREN authorised agent in Ghana. Our partners stock genuine TRUSCREN phone screens for iPhone, Samsung, Tecno, Infinix and Itel in Accra (Circle, Kaneshie, Lapaz), Kasoa and Kumasi.">
+  <meta name="description" content="Find your nearest TRUSCREN authorised agent in Ghana. Our partners stock genuine TRUSCREN phone screens for iPhone, Samsung, Tecno, Infinix and Itel in Accra (Circle, Kaneshie, Lapaz), Kasoa and Kumasi (Kejetia and PZ).">
   <link rel="canonical" href="https://www.truscrenafrica.com/find-an-agent.html">
 
   <!-- ═══ hreflang: tells Google and AI assistants about both language versions ═══ -->
@@ -175,7 +175,9 @@
     .agent-co{font-size:0.68rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--brand);margin-bottom:0.2rem;}
     .agent-name{font-size:var(--text-heading-2xs);line-height:var(--leading-heading-2xs);letter-spacing:var(--tracking-heading-2xs);font-weight:700;color:var(--dark);margin-bottom:0.2rem;}
     .agent-addr{font-size:0.83rem;color:var(--mid);line-height:1.5;margin-bottom:0.6rem;}
-    .agent-actions{display:flex;gap:0.5rem;}
+    .agent-actions{display:flex;gap:0.5rem;flex-wrap:wrap;}
+    .agent-call{display:inline-flex;align-items:center;gap:0.35rem;font-size:0.78rem;font-weight:600;color:#fff;background:var(--brand);padding:0.4rem 0.8rem;border-radius:5px;text-decoration:none;white-space:nowrap;transition:background 0.15s;}
+    .agent-call:hover{background:var(--brand-h);}
     .agent-dir{display:inline-flex;align-items:center;gap:0.3rem;font-size:0.78rem;font-weight:600;color:#fff;background:var(--secondary);padding:0.4rem 0.8rem;border-radius:5px;text-decoration:none;transition:background 0.15s;}
     .agent-dir:hover{background:var(--teal);}
     .ag-no-results{padding:2rem 1rem;text-align:center;color:var(--mid);font-size:0.9rem;display:none;}
@@ -185,12 +187,9 @@
     .popup-name{font-size:0.95rem;font-weight:700;color:var(--dark);margin:0.1rem 0 0.3rem;}
     .popup-addr{font-size:0.8rem;color:var(--mid);margin-bottom:0.5rem;}
     .popup-dir{font-size:0.78rem;font-weight:600;color:var(--secondary);text-decoration:none;}
+    .popup-calls{display:flex;flex-wrap:wrap;gap:0.35rem;margin-bottom:0.5rem;}
+    .popup-call{display:inline-flex;align-items:center;font-size:0.76rem;font-weight:600;color:#fff;background:var(--brand);padding:0.25rem 0.6rem;border-radius:5px;text-decoration:none;}
 
-    .phone-ref{margin-top:1.5rem;padding:1.25rem 1.5rem;background:var(--light-bg);border-radius:var(--radius-3xl);border:1.5px solid var(--border);}
-    .phone-ref h3{font-size:0.9rem;font-weight:800;color:var(--dark);margin-bottom:0.6rem;}
-    .phone-co{font-size:0.86rem;color:var(--mid);line-height:1.9;}
-    .phone-co a{color:var(--secondary);text-decoration:none;font-weight:600;}
-    .phone-co a:hover{text-decoration:underline;}
 
     .ag-cta{max-width:1280px;margin:0 auto 3rem;padding:0 1.5rem;}
     .ag-cta-box{background:var(--primary);border-radius:var(--radius-3xl);padding:2.5rem 2rem;text-align:center;position:relative;overflow:hidden;}
@@ -215,6 +214,8 @@
       .hamburger{display:flex !important;}
       .ag-layout{grid-template-columns:1fr;height:auto;}
       .ag-list{height:340px;order:2;}
+      .agent-actions{gap:0.4rem;}
+      .agent-dir,.agent-call{flex:1 1 auto;justify-content:center;}
       #ag-map{height:360px;order:1;}
     }
     @media (max-width:540px){
@@ -324,7 +325,7 @@
   <div class="ag-hero-in">
     <div class="ag-tag">Our TRUSCREN Shops</div>
     <h1 class="reveal">Find a TRUSCREN <em>Shop</em> Near You</h1>
-    <p class="reveal">Our shops stock genuine TRUSCREN screens for iPhone, Samsung, Tecno, Infinix and Itel across Accra, Kasoa and Kumasi. Find your nearest shop on the map, or search below.</p>
+    <p class="reveal">Our shops stock genuine TRUSCREN screens for iPhone, Samsung, Tecno, Infinix and Itel across Accra, Kasoa and Kumasi (Kejetia and PZ). Find your nearest shop on the map, get directions, or call the shop directly.</p>
   </div>
 </section>
 
@@ -336,86 +337,99 @@
 
   <div class="ag-layout">
     <div class="ag-list reveal" id="ag-list">
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="0" data-search="truscren — circle mall wholesale shop 34, block a, circle mall, kwame nkrumah circle, accra">
-        <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Circle Mall Wholesale</div>
-        <div class="agent-addr">Shop 34, Block A, Circle Mall, Kwame Nkrumah Circle, Accra</div>
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="0" data-search="truscren circle mall wholesale 2nd floor, circle mall, tiptoe lane, kwame nkrumah circle, accra truscren wholesale shop 0530518549">
+        <div class="agent-co">TRUSCREN Wholesale Shop</div>
+        <div class="agent-name">TRUSCREN Circle Mall Wholesale</div>
+        <div class="agent-addr">2nd Floor, Circle Mall, Tiptoe Lane, Kwame Nkrumah Circle, Accra</div>
         <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Circle+Mall%2C+Kwame+Nkrumah+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=2nd+Floor%2C+Circle+Mall%2C+Tiptoe+Lane%2C+Kwame+Nkrumah+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233530518549" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>053 051 8549</a>
         </div>
       </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="1" data-search="truscren — navana plaza navana plaza, tiptoe lane, kwame nkrumah circle, accra">
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="1" data-search="truscren circle bus stop circle bus stop, accra–nsawam road, beside circle mall, accra truscren shop 0551686703">
         <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Navana Plaza</div>
+        <div class="agent-name">TRUSCREN Circle Bus Stop</div>
+        <div class="agent-addr">Circle Bus Stop, Accra–Nsawam Road, beside Circle Mall, Accra</div>
+        <div class="agent-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Circle+Bus+Stop%2C+Accra%E2%80%93Nsawam+Road%2C+beside+Circle+Mall%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233551686703" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>055 168 6703</a>
+        </div>
+      </div>
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="2" data-search="truscren navana plaza navana plaza, tiptoe lane, kwame nkrumah circle, accra truscren shop 0551593337">
+        <div class="agent-co">TRUSCREN Shop</div>
+        <div class="agent-name">TRUSCREN Navana Plaza</div>
         <div class="agent-addr">Navana Plaza, Tiptoe Lane, Kwame Nkrumah Circle, Accra</div>
         <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Navana+Plaza%2C+Tiptoe+Lane%2C+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Navana+Plaza%2C+Tiptoe+Lane%2C+Kwame+Nkrumah+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233551593337" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>055 159 3337</a>
         </div>
       </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="2" data-search="truscren — vvip adjacent royal vvip station, circle overhead, accra">
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="3" data-search="truscren vvip vvip station, off holy garden police station, kwame nkrumah circle, accra truscren shop 0551668867">
         <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — VVIP</div>
-        <div class="agent-addr">Adjacent Royal VVIP Station, Circle Overhead, Accra</div>
+        <div class="agent-name">TRUSCREN VVIP</div>
+        <div class="agent-addr">VVIP Station, off Holy Garden Police Station, Kwame Nkrumah Circle, Accra</div>
         <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Royal+VVIP+Station%2C+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=VVIP+Station%2C+off+Holy+Garden+Police+Station%2C+Kwame+Nkrumah+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233551668867" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>055 166 8867</a>
         </div>
       </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="3" data-search="truscren — kumasi wholesale kumasi">
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="4" data-search="truscren shiphouse shiphouse, tiptoe lane, kwame nkrumah circle, accra truscren shop ">
         <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Kumasi Wholesale</div>
-        <div class="agent-addr">Kumasi</div>
-        <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Kumasi+Central%2C+Kumasi" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
-        </div>
-      </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="4" data-search="truscren — kasoa kasoa">
-        <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Kasoa</div>
-        <div class="agent-addr">Kasoa</div>
-        <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Kasoa%2C+Central+Region%2C+Ghana" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
-        </div>
-      </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="5" data-search="truscren — shiphouse shiphouse, tiptoe lane, kwame nkrumah circle, accra">
-        <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Shiphouse</div>
+        <div class="agent-name">TRUSCREN Shiphouse</div>
         <div class="agent-addr">Shiphouse, Tiptoe Lane, Kwame Nkrumah Circle, Accra</div>
         <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Tiptoe+Lane%2C+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Shiphouse%2C+Tiptoe+Lane%2C+Kwame+Nkrumah+Circle%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
         </div>
       </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="6" data-search="truscren — lapaz lapaz, accra">
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="5" data-search="truscren lapaz lapaz, accra truscren shop 0535188530">
         <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Lapaz</div>
+        <div class="agent-name">TRUSCREN Lapaz</div>
         <div class="agent-addr">Lapaz, Accra</div>
         <div class="agent-actions">
           <a href="https://www.google.com/maps/search/?api=1&query=Lapaz%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233535188530" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>053 518 8530</a>
         </div>
       </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="7" data-search="truscren — kaneshie kaneshie, accra">
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="6" data-search="truscren kaneshie kaneshie, accra truscren shop 0535188530">
         <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Kaneshie</div>
+        <div class="agent-name">TRUSCREN Kaneshie</div>
         <div class="agent-addr">Kaneshie, Accra</div>
         <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Kaneshie+Market%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Kaneshie%2C+Accra" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233535188530" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>053 518 8530</a>
         </div>
       </div>
-      <div class="agent-item tsc-glow tsc-glow-light" data-id="8" data-search="truscren — kasoa kasoa">
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="7" data-search="truscren kasoa kasoa truscren shop 0246670244 0535188530">
         <div class="agent-co">TRUSCREN Shop</div>
-        <div class="agent-name">TRUSCREN — Kasoa</div>
+        <div class="agent-name">TRUSCREN Kasoa</div>
         <div class="agent-addr">Kasoa</div>
         <div class="agent-actions">
-          <a href="https://www.google.com/maps/search/?api=1&query=Kasoa%2C+Central+Region%2C+Ghana" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Kasoa" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233246670244" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>024 667 0244</a>
+          <a href="tel:+233535188530" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>053 518 8530</a>
+        </div>
+      </div>
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="8" data-search="truscren kumasi wholesale – dubai gate 8 kejetia market, dubai gate 8, kumasi truscren wholesale shop 0593801803">
+        <div class="agent-co">TRUSCREN Wholesale Shop</div>
+        <div class="agent-name">TRUSCREN Kumasi Wholesale – Dubai Gate 8</div>
+        <div class="agent-addr">Kejetia Market, Dubai Gate 8, Kumasi</div>
+        <div class="agent-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Kejetia+Market%2C+Dubai+Gate+8%2C+Kumasi" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233593801803" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>059 380 1803</a>
+        </div>
+      </div>
+      <div class="agent-item tsc-glow tsc-glow-light" data-id="9" data-search="truscren kumasi – agyekum plaza agyekum plaza, pz, kumasi truscren shop 0551658360">
+        <div class="agent-co">TRUSCREN Shop</div>
+        <div class="agent-name">TRUSCREN Kumasi – Agyekum Plaza</div>
+        <div class="agent-addr">Agyekum Plaza, PZ, Kumasi</div>
+        <div class="agent-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Agyekum+Plaza%2C+PZ%2C+Kumasi" target="_blank" rel="noopener noreferrer" class="agent-dir">Directions</a>
+          <a href="tel:+233551658360" class="agent-call"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>055 165 8360</a>
         </div>
       </div>
       <div class="ag-no-results" id="ag-no-results">No shops match your search. Try a different area.</div>
     </div>
     <div id="ag-map"></div>
-  </div>
-
-  <div class="phone-ref reveal">
-    <h3>Shop phone lines</h3>
-    <div class="phone-co"><a href="tel:+233530518549">0530518549</a> · <a href="tel:+233245500726">0245500726</a> · <a href="tel:+233593801803">0593801803</a> · <a href="tel:+233547279341">0547279341</a> · <a href="tel:+233245731301">0245731301</a> · <a href="tel:+233545330044">0545330044</a> · <a href="tel:+233246359640">0246359640</a> · <a href="tel:+233272775188">0272775188</a> · <a href="tel:+233535188570">0535188570</a></div>
   </div>
 </div>
 
@@ -528,15 +542,16 @@
   });
 
   var locations = [
-      {id:0,name:"TRUSCREN \u2014 Circle Mall Wholesale",addr:"Shop 34, Block A, Circle Mall, Kwame Nkrumah Circle, Accra",lat:5.5709,lng:-0.21,maps:"https://www.google.com/maps/search/?api=1&query=Circle+Mall%2C+Kwame+Nkrumah+Circle%2C+Accra"},
-      {id:1,name:"TRUSCREN \u2014 Navana Plaza",addr:"Navana Plaza, Tiptoe Lane, Kwame Nkrumah Circle, Accra",lat:5.5701,lng:-0.2118,maps:"https://www.google.com/maps/search/?api=1&query=Navana+Plaza%2C+Tiptoe+Lane%2C+Circle%2C+Accra"},
-      {id:2,name:"TRUSCREN \u2014 VVIP",addr:"Adjacent Royal VVIP Station, Circle Overhead, Accra",lat:5.5716,lng:-0.2074,maps:"https://www.google.com/maps/search/?api=1&query=Royal+VVIP+Station%2C+Circle%2C+Accra"},
-      {id:3,name:"TRUSCREN \u2014 Kumasi Wholesale",addr:"Kumasi",lat:6.6906,lng:-1.6169,maps:"https://www.google.com/maps/search/?api=1&query=Kumasi+Central%2C+Kumasi"},
-      {id:4,name:"TRUSCREN \u2014 Kasoa",addr:"Kasoa",lat:5.534,lng:-0.416,maps:"https://www.google.com/maps/search/?api=1&query=Kasoa%2C+Central+Region%2C+Ghana"},
-      {id:5,name:"TRUSCREN \u2014 Shiphouse",addr:"Shiphouse, Tiptoe Lane, Kwame Nkrumah Circle, Accra",lat:5.5741,lng:-0.20779999999999998,maps:"https://www.google.com/maps/search/?api=1&query=Tiptoe+Lane%2C+Circle%2C+Accra"},
-      {id:6,name:"TRUSCREN \u2014 Lapaz",addr:"Lapaz, Accra",lat:5.606,lng:-0.257,maps:"https://www.google.com/maps/search/?api=1&query=Lapaz%2C+Accra"},
-      {id:7,name:"TRUSCREN \u2014 Kaneshie",addr:"Kaneshie, Accra",lat:5.5606,lng:-0.235,maps:"https://www.google.com/maps/search/?api=1&query=Kaneshie+Market%2C+Accra"},
-      {id:8,name:"TRUSCREN \u2014 Kasoa",addr:"Kasoa",lat:5.537999999999999,lng:-0.412,maps:"https://www.google.com/maps/search/?api=1&query=Kasoa%2C+Central+Region%2C+Ghana"}
+      {id:0,company:"TRUSCREN Wholesale Shop",name:"TRUSCREN Circle Mall Wholesale",addr:"2nd Floor, Circle Mall, Tiptoe Lane, Kwame Nkrumah Circle, Accra",phones:[{tel:"+233530518549",label:"053 051 8549"}],lat:5.57146,lng:-0.21498,maps:"https://www.google.com/maps/search/?api=1&query=2nd+Floor%2C+Circle+Mall%2C+Tiptoe+Lane%2C+Kwame+Nkrumah+Circle%2C+Accra"},
+      {id:1,company:"TRUSCREN Shop",name:"TRUSCREN Circle Bus Stop",addr:"Circle Bus Stop, Accra–Nsawam Road, beside Circle Mall, Accra",phones:[{tel:"+233551686703",label:"055 168 6703"}],lat:5.5702,lng:-0.2153,maps:"https://www.google.com/maps/search/?api=1&query=Circle+Bus+Stop%2C+Accra%E2%80%93Nsawam+Road%2C+beside+Circle+Mall%2C+Accra"},
+      {id:2,company:"TRUSCREN Shop",name:"TRUSCREN Navana Plaza",addr:"Navana Plaza, Tiptoe Lane, Kwame Nkrumah Circle, Accra",phones:[{tel:"+233551593337",label:"055 159 3337"}],lat:5.57111,lng:-0.21515,maps:"https://www.google.com/maps/search/?api=1&query=Navana+Plaza%2C+Tiptoe+Lane%2C+Kwame+Nkrumah+Circle%2C+Accra"},
+      {id:3,company:"TRUSCREN Shop",name:"TRUSCREN VVIP",addr:"VVIP Station, off Holy Garden Police Station, Kwame Nkrumah Circle, Accra",phones:[{tel:"+233551668867",label:"055 166 8867"}],lat:5.57055,lng:-0.2144,maps:"https://www.google.com/maps/search/?api=1&query=VVIP+Station%2C+off+Holy+Garden+Police+Station%2C+Kwame+Nkrumah+Circle%2C+Accra"},
+      {id:4,company:"TRUSCREN Shop",name:"TRUSCREN Shiphouse",addr:"Shiphouse, Tiptoe Lane, Kwame Nkrumah Circle, Accra",phones:[],lat:5.5741,lng:-0.2078,maps:"https://www.google.com/maps/search/?api=1&query=Shiphouse%2C+Tiptoe+Lane%2C+Kwame+Nkrumah+Circle%2C+Accra"},
+      {id:5,company:"TRUSCREN Shop",name:"TRUSCREN Lapaz",addr:"Lapaz, Accra",phones:[{tel:"+233535188530",label:"053 518 8530"}],lat:5.606,lng:-0.257,maps:"https://www.google.com/maps/search/?api=1&query=Lapaz%2C+Accra"},
+      {id:6,company:"TRUSCREN Shop",name:"TRUSCREN Kaneshie",addr:"Kaneshie, Accra",phones:[{tel:"+233535188530",label:"053 518 8530"}],lat:5.5606,lng:-0.235,maps:"https://www.google.com/maps/search/?api=1&query=Kaneshie%2C+Accra"},
+      {id:7,company:"TRUSCREN Shop",name:"TRUSCREN Kasoa",addr:"Kasoa",phones:[{tel:"+233246670244",label:"024 667 0244"},{tel:"+233535188530",label:"053 518 8530"}],lat:5.534,lng:-0.416,maps:"https://www.google.com/maps/search/?api=1&query=Kasoa"},
+      {id:8,company:"TRUSCREN Wholesale Shop",name:"TRUSCREN Kumasi Wholesale – Dubai Gate 8",addr:"Kejetia Market, Dubai Gate 8, Kumasi",phones:[{tel:"+233593801803",label:"059 380 1803"}],lat:6.70035,lng:-1.61782,maps:"https://www.google.com/maps/search/?api=1&query=Kejetia+Market%2C+Dubai+Gate+8%2C+Kumasi"},
+      {id:9,company:"TRUSCREN Shop",name:"TRUSCREN Kumasi – Agyekum Plaza",addr:"Agyekum Plaza, PZ, Kumasi",phones:[{tel:"+233551658360",label:"055 165 8360"}],lat:6.69666,lng:-1.62188,maps:"https://www.google.com/maps/search/?api=1&query=Agyekum+Plaza%2C+PZ%2C+Kumasi"}
   ];
 
   var map = L.map('ag-map').setView([5.6037, -0.1870], 11);
@@ -555,19 +570,26 @@
   var markers = {};
   locations.forEach(function(loc){
     var m = L.marker([loc.lat, loc.lng], {icon:brandIcon}).addTo(map);
-    m.bindPopup('<div class="popup-co">'+loc.company+'</div><div class="popup-name">'+loc.name+'</div><div class="popup-addr">'+loc.addr+'</div><a class="popup-dir" href="'+loc.maps+'" target="_blank" rel="noopener noreferrer">Get directions →</a>');
+    var calls = loc.phones.map(function(p){
+      return '<a class="popup-call" href="tel:'+p.tel+'">'+p.label+'</a>';
+    }).join('');
+    m.bindPopup('<div class="popup-co">'+loc.company+'</div>'+
+                '<div class="popup-name">'+loc.name+'</div>'+
+                '<div class="popup-addr">'+loc.addr+'</div>'+
+                (calls ? '<div class="popup-calls">'+calls+'</div>' : '')+
+                '<a class="popup-dir" href="'+loc.maps+'" target="_blank" rel="noopener noreferrer">Get directions →</a>');
     markers[loc.id] = m;
   });
 
   // list <-> map interaction
   document.querySelectorAll('.agent-item').forEach(function(item){
     item.addEventListener('click', function(e){
-      if(e.target.closest('.agent-dir')) return; // let directions link work
+      if(e.target.closest('a')) return; // let the Directions / Call buttons work
       var id = +item.dataset.id;
       document.querySelectorAll('.agent-item').forEach(function(i){i.classList.remove('active');});
       item.classList.add('active');
       var loc = locations.find(function(l){return l.id===id;});
-      map.setView([loc.lat, loc.lng], 15);
+      map.setView([loc.lat, loc.lng], 18);
       markers[id].openPopup();
     });
   });
