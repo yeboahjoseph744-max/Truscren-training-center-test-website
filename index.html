@@ -463,7 +463,7 @@
     .format-section { padding: 4rem 1.5rem; background: var(--light-bg); }
     .fmt-grid {
       max-width: 1280px; margin: 0 auto;
-      display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem;
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem;
     }
     .fmt-card {
       background: #fff; border: 1px solid var(--border); border-radius: var(--radius-3xl);
@@ -1683,6 +1683,42 @@
     /* Card thumbnails now show the photo through a light 0.25 tint, so the
        white labels get a shadow to stay legible over the brighter areas. */
     .c-thumb-name, .c-thumb-partner { text-shadow: 0 2px 10px rgba(0,0,0,0.9); }
+    /* ═════ APPLE-STYLE GLASS (tsc-glass / tsc-glass-dark) ═════
+       Added at the end of the block so it wins over the base card rules. */
+    .tsc-glass{
+      border-radius:28px;
+      background:rgba(255,255,255,.55);
+      backdrop-filter:blur(20px) saturate(180%);
+      -webkit-backdrop-filter:blur(20px) saturate(180%);
+      border:1px solid rgba(255,255,255,.6);
+      box-shadow:0 8px 32px rgba(38,46,61,.12), inset 0 1px 0 rgba(255,255,255,.7);
+    }
+    .tsc-glass-dark{
+      border-radius:28px;
+      background:rgba(255,255,255,.08);
+      backdrop-filter:blur(20px) saturate(180%);
+      -webkit-backdrop-filter:blur(20px) saturate(180%);
+      border:1px solid rgba(255,255,255,.18);
+      box-shadow:0 8px 32px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.12);
+    }
+    @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+      .tsc-glass{background:rgba(255,255,255,.92)}
+      .tsc-glass-dark{background:#323B4D}
+    }
+
+    /* small stat boxes keep a tighter radius */
+    .stat-box.tsc-glass-dark{border-radius:24px;}
+    /* icon tiles inside cards */
+    .fmt-ico{border-radius:16px;box-shadow:0 6px 18px rgba(255,105,0,.35);}
+    /* small grey text on the glass cards: lightened to pass 4.5:1 contrast */
+    .stat-box.tsc-glass-dark .stat-l{color:rgba(255,255,255,.78);}
+    .c-card.tsc-glass-dark .c-meta,
+    .c-card.tsc-glass-dark .c-partner{color:rgba(255,255,255,.62);}
+    /* phones: smaller stat numbers so "Hands-On" stays on one line */
+    @media (max-width:479px){
+      .stat-box.tsc-glass-dark{padding-left:.75rem;padding-right:.75rem;}
+      .stat-box.tsc-glass-dark .stat-n{font-size:1.5rem;}
+    }
   </style>
   <style id="mobile-fixes">
     /* 1. Single floating WhatsApp button (52px, 16px from the corner) */
@@ -1907,7 +1943,7 @@
   </div>
 
   <div class="courses-grid">
-    <a class="c-card r reveal" href="screen-repair-course.html" style="text-decoration:none;color:inherit;display:block;">
+    <a class="c-card tsc-glass-dark r reveal" href="screen-repair-course.html" style="text-decoration:none;color:inherit;display:block;">
       <div class="c-thumb" style="padding:0;position:relative;overflow:hidden;">
         <img src="Brand_assets/course-screen-repair.webp" alt="Phone Screen &amp; Display Repair course at TRUSCREN TECH HUB" width="900" height="301" loading="lazy" style="width:100%;height:118px;object-fit:cover;display:block;">
         <div style="position:absolute;inset:0;background:rgba(38,46,61,0.25);display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;">
@@ -1922,7 +1958,7 @@
       </div>
     </a>
 
-    <a class="c-card r d1 reveal" href="micro-soldering-course.html" style="text-decoration:none;color:inherit;display:block;">
+    <a class="c-card tsc-glass-dark r d1 reveal" href="micro-soldering-course.html" style="text-decoration:none;color:inherit;display:block;">
       <div class="c-thumb" style="padding:0;position:relative;overflow:hidden;">
         <img src="Brand_assets/course-micro-soldering.webp" alt="Circuit Board Micro-Soldering course at TRUSCREN TECH HUB" width="900" height="360" loading="lazy" style="width:100%;height:118px;object-fit:cover;display:block;">
         <div style="position:absolute;inset:0;background:rgba(38,46,61,0.25);display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;">
@@ -1937,7 +1973,7 @@
       </div>
     </a>
 
-    <a class="c-card r d2 reveal" href="ev-battery-course.html" style="text-decoration:none;color:inherit;display:block;">
+    <a class="c-card tsc-glass-dark r d2 reveal" href="ev-battery-course.html" style="text-decoration:none;color:inherit;display:block;">
       <div class="c-thumb" style="padding:0;position:relative;overflow:hidden;">
         <img src="Brand_assets/course-ev-battery.webp" alt="EV Battery Diagnostics course at TRUSCREN TECH HUB" width="900" height="291" loading="lazy" style="width:100%;height:118px;object-fit:cover;display:block;">
         <div style="position:absolute;inset:0;background:rgba(38,46,61,0.25);display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;">
@@ -1964,12 +2000,12 @@
       <a href="tech-hub.html#enrol" class="btn-white">Enrol for 2026 →</a>
     </div>
     <div class="stats-grid">
-      <div class="stat-box r reveal"><span class="stat-n">2026</span><span class="stat-l">First cohort launching — enrol now to secure your place</span></div>
-      <div class="stat-box r d1 reveal"><span class="stat-n">&lt;0.5%</span><span class="stat-l">Screen defect rate across all genuine TRUSCREN displays we supply</span></div>
-      <div class="stat-box r d2 reveal"><span class="stat-n">12-Mo</span><span class="stat-l">Quality guarantee on every screen supplied through TRUSCREN</span></div>
-      <div class="stat-box r reveal"><span class="stat-n">3</span><span class="stat-l">Course tracks — Screen Repair, Micro-Soldering &amp; EV Battery Tech</span></div>
-      <div class="stat-box r d1 reveal"><span class="stat-n">Hands-On</span><span class="stat-l">Practical training on real devices, real repairs</span></div>
-      <div class="stat-box r d2 reveal"><span class="stat-n">Accra</span><span class="stat-l">First campus location — Spintex, Accra (expanding nationwide)</span></div>
+      <div class="stat-box tsc-glass-dark r reveal"><span class="stat-n">2026</span><span class="stat-l">First cohort launching — enrol now to secure your place</span></div>
+      <div class="stat-box tsc-glass-dark r d1 reveal"><span class="stat-n">&lt;0.5%</span><span class="stat-l">Screen defect rate across all genuine TRUSCREN displays we supply</span></div>
+      <div class="stat-box tsc-glass-dark r d2 reveal"><span class="stat-n">12-Mo</span><span class="stat-l">Quality guarantee on every screen supplied through TRUSCREN</span></div>
+      <div class="stat-box tsc-glass-dark r reveal"><span class="stat-n">3</span><span class="stat-l">Course tracks — Screen Repair, Micro-Soldering &amp; EV Battery Tech</span></div>
+      <div class="stat-box tsc-glass-dark r d1 reveal"><span class="stat-n">Hands-On</span><span class="stat-l">Practical training on real devices, real repairs</span></div>
+      <div class="stat-box tsc-glass-dark r d2 reveal"><span class="stat-n">Accra</span><span class="stat-l">First campus location — Spintex, Accra (expanding nationwide)</span></div>
     </div>
   </div>
 </section>
