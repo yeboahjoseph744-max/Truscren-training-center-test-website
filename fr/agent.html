@@ -691,6 +691,27 @@
     .pitch-wa:hover{background:#1ebe5d;transform:translateY(-1px);}
     @media (max-width:860px){.branch-grid{grid-template-columns:1fr;}.pitch-benefits{grid-template-columns:1fr;}.pitch-box{padding:2.25rem 1.5rem;}}
 </style>
+  <link rel="stylesheet" href="wa-chooser.css">
+  <style id="mobile-fixes">
+    /* 1. Single floating WhatsApp button (52px, 16px from the corner) */
+    .qa-cluster{right:16px;bottom:16px;gap:0;}
+    .qa-cluster .qa-pill{height:52px;width:52px;border-radius:26px;}
+    .qa-cluster .qa-ico{width:52px;height:52px;}
+    .qa-cluster .qa-label{padding-left:52px;}
+    @media (hover:none){.qa-cluster .qa-pill:hover{width:52px;}}
+    /* keep the button clear of the last lines of content */
+    footer{padding-bottom:calc(2rem + 88px);}
+    @media (max-width:640px){.qa-cluster{right:16px;bottom:16px;}.qa-cluster .qa-pill{height:52px;width:52px;}.qa-cluster .qa-ico{width:52px;height:52px;}}
+    /* 4. Footer: Ebony Clay background, readable text */
+    footer{background:#262E3D;}
+    footer .foot-brand p, footer .foot-col a, footer .foot-btm, footer .foot-btm a, footer .foot-note, footer .foot-note a{color:#C9CED6;}
+    footer .soc{color:#C9CED6;background:rgba(255,255,255,0.10);}
+    footer .soc:hover{color:#fff;background:#FF6900;}
+    footer .foot-trustpilot a{color:#C9CED6;}
+    footer .foot-col a:hover{color:#FF6900;}
+    footer .foot-btm a:hover{color:#fff;}
+    footer .foot-top, footer .foot-trustpilot{border-color:rgba(255,255,255,0.14);}
+  </style>
 </head>
 <body>
 
@@ -700,7 +721,7 @@
   <div class="nav-in">
     <a href="/index.html" class="logo">
       <img src="/Brand_assets/extracted/truscren-badge-round.png" alt="TRUSCREN" class="logo-badge">
-      <span class="logo-wordmark">TRUS<span style="color:#005843;">CREN</span></span>
+      <span class="logo-wordmark">TRUS<span style="color:#FF6900;">CREN</span></span>
     </a>
 
     <div class="nav-srch">
@@ -834,7 +855,7 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.64 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>+233 54 122 4699</span>
         </div>
-        <a class="branch-wa" href="https://wa.me/233541224699?text=Bonjour%20TRUSCREN%20Ghana%2C%20je%20souhaite%20des%20informations%20sur%20les%20%C3%A9crans." target="_blank" rel="noopener noreferrer">
+        <a class="branch-wa" data-wa-direct href="https://wa.me/233541224699?text=Bonjour%20TRUSCREN%20Ghana%2C%20je%20souhaite%20des%20informations%20sur%20les%20%C3%A9crans." target="_blank" rel="noopener noreferrer">
           <svg width="17" height="17" viewBox="0 0 32 32" fill="currentColor"><path d="M16.003 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.347.63 4.608 1.813 6.587L2.667 29.333l6.947-1.773A13.28 13.28 0 0 0 16.003 29.333C23.36 29.333 29.333 23.36 29.333 16c0-7.36-5.973-13.333-13.33-13.333z"/></svg>
           Écrire sur WhatsApp
         </a>
@@ -850,9 +871,9 @@
         </div>
         <div class="branch-detail">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.64 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span>+228 73 04 08 19</span>
+          <span>+228 90 46 59 36<br>+228 73 04 08 19</span>
         </div>
-        <a class="branch-wa" href="https://wa.me/22873040819?text=Bonjour%20TRUSCREN%20Togo%2C%20je%20souhaite%20des%20informations%20sur%20les%20%C3%A9crans." target="_blank" rel="noopener noreferrer">
+        <a class="branch-wa" data-wa-direct href="https://wa.me/22873040819?text=Bonjour%20TRUSCREN%20Togo%2C%20je%20souhaite%20des%20informations%20sur%20les%20%C3%A9crans." target="_blank" rel="noopener noreferrer">
           <svg width="17" height="17" viewBox="0 0 32 32" fill="currentColor"><path d="M16.003 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.347.63 4.608 1.813 6.587L2.667 29.333l6.947-1.773A13.28 13.28 0 0 0 16.003 29.333C23.36 29.333 29.333 23.36 29.333 16c0-7.36-5.973-13.333-13.33-13.333z"/></svg>
           Écrire sur WhatsApp
         </a>
@@ -870,7 +891,7 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.64 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>+225 86 95 60 77</span>
         </div>
-        <a class="branch-wa" href="https://wa.me/22586956077?text=Bonjour%20TRUSCREN%20C%C3%B4te%20d%27Ivoire%2C%20je%20souhaite%20des%20informations%20sur%20les%20%C3%A9crans." target="_blank" rel="noopener noreferrer">
+        <a class="branch-wa" data-wa-direct href="https://wa.me/22586956077?text=Bonjour%20TRUSCREN%20C%C3%B4te%20d%27Ivoire%2C%20je%20souhaite%20des%20informations%20sur%20les%20%C3%A9crans." target="_blank" rel="noopener noreferrer">
           <svg width="17" height="17" viewBox="0 0 32 32" fill="currentColor"><path d="M16.003 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.347.63 4.608 1.813 6.587L2.667 29.333l6.947-1.773A13.28 13.28 0 0 0 16.003 29.333C23.36 29.333 29.333 23.36 29.333 16c0-7.36-5.973-13.333-13.33-13.333z"/></svg>
           Écrire sur WhatsApp
         </a>
@@ -1480,14 +1501,6 @@
     <span class="qa-ico"><svg width="22" height="22" viewBox="0 0 32 32" fill="currentColor"><path d="M16.003 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.347.63 4.608 1.813 6.587L2.667 29.333l6.947-1.773A13.28 13.28 0 0 0 16.003 29.333C23.36 29.333 29.333 23.36 29.333 16c0-7.36-5.973-13.333-13.33-13.333z"/></svg></span>
     <span class="qa-label">WhatsApp</span>
   </a>
-  <a class="qa-pill" href="tel:+233541224699" style="--from:#007A5E;--to:#005843;" aria-label="Appelez-nous">
-    <span class="qa-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-    <span class="qa-label">Appelez-nous</span>
-  </a>
-  <a class="qa-pill" href="/tech-hub.html#enrol" style="--from:#FF6900;--to:#E05500;" aria-label="S'inscrire">
-    <span class="qa-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg></span>
-    <span class="qa-label">S'inscrire</span>
-  </a>
 </div>
 
 <script type="text/javascript" src="//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
@@ -1497,5 +1510,6 @@
   }, { threshold: 0.15 });
   document.querySelectorAll('.reveal').forEach(el => obsFinal.observe(el));
 </script>
+<script src="wa-chooser.js" defer></script>
 </body>
 </html>

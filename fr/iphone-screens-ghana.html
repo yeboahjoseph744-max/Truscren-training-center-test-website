@@ -333,6 +333,18 @@
       isolation: auto;
     }
   </style>
+  <link rel="stylesheet" href="wa-chooser.css">
+  <style id="mobile-fixes">
+    /* 4. Footer: Ebony Clay background, readable text */
+    footer{background:#262E3D;}
+    footer .foot-brand p, footer .foot-col a, footer .foot-btm, footer .foot-btm a, footer .foot-note, footer .foot-note a{color:#C9CED6;}
+    footer .soc{color:#C9CED6;background:rgba(255,255,255,0.10);}
+    footer .soc:hover{color:#fff;background:#FF6900;}
+    footer .foot-trustpilot a{color:#C9CED6;}
+    footer .foot-col a:hover{color:#FF6900;}
+    footer .foot-btm a:hover{color:#fff;}
+    footer .foot-top, footer .foot-trustpilot{border-color:rgba(255,255,255,0.14);}
+  </style>
 </head>
 <body>
 
@@ -340,7 +352,7 @@
   <div class="nav-in">
     <a href="/index.html" class="logo">
       <img src="/Brand_assets/extracted/truscren-badge-round.png" alt="TRUSCREN" class="logo-badge">
-      <span class="logo-wordmark">TRUS<span style="color:#005843;">CREN</span></span>
+      <span class="logo-wordmark">TRUS<span style="color:#FF6900;">CREN</span></span>
     </a>
     <ul class="nav-links">
       <li><a href="/index.html">Accueil</a></li>
@@ -582,5 +594,6 @@
   }, { threshold: 0.15 });
   document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 </script>
+<script src="wa-chooser.js" defer></script>
 </body>
 </html>
