@@ -227,7 +227,8 @@
 
     /* ── HERO ── */
     .hero {
-      background: var(--primary) url('Brand_assets/repair-stall.jpg') center/cover no-repeat;
+      background: var(--primary) url('Brand_assets/ev-battery-hero.jpg') center/cover no-repeat;
+      background-image: image-set(url('Brand_assets/ev-battery-hero.webp') type('image/webp'), url('Brand_assets/ev-battery-hero.jpg') type('image/jpeg'));
       padding: 6.5rem 1.5rem 4rem;
       margin-top: 72px;
       position: relative; overflow: hidden;
@@ -246,66 +247,6 @@
       max-width: 1280px; margin: 0 auto; position: relative; z-index: 1;
       display: grid; grid-template-columns: 1fr 1fr;
       align-items: center; gap: 3rem;
-    }
-    /* Right column — logo showcase */
-    .hero-logo-col {
-      display: flex; align-items: center; justify-content: center;
-      position: relative;
-    }
-    .hero-logo-scene {
-      position: relative; width: 340px; height: 340px;
-      display: flex; align-items: center; justify-content: center;
-    }
-    /* Layered glowing halos */
-    .hero-logo-scene::before,
-    .hero-logo-scene::after {
-      content: ''; position: absolute;
-      border-radius: 50%; pointer-events: none;
-    }
-    .hero-logo-scene::before {
-      /* outer green halo */
-      width: 320px; height: 320px;
-      background: radial-gradient(circle, rgba(0,88,67,0.38) 0%, transparent 70%);
-      filter: blur(42px);
-      animation: halo-breathe 4s ease-in-out infinite;
-    }
-    .hero-logo-scene::after {
-      /* inner orange halo — offset slightly */
-      width: 220px; height: 220px;
-      background: radial-gradient(circle, rgba(255,105,0,0.42) 0%, transparent 65%);
-      filter: blur(30px);
-      animation: halo-breathe 4s ease-in-out infinite 0.6s;
-    }
-    @keyframes halo-breathe {
-      0%, 100% { opacity: 0.75; transform: scale(1); }
-      50%       { opacity: 1;    transform: scale(1.08); }
-    }
-    .hero-logo-img {
-      position: relative; z-index: 2;
-      width: 260px; height: auto;
-      filter:
-        drop-shadow(0 0 28px rgba(255,105,0,0.55))
-        drop-shadow(0 0 60px rgba(255,105,0,0.22))
-        drop-shadow(0 24px 40px rgba(0,0,0,0.55));
-      animation: logo-float 5s ease-in-out infinite;
-    }
-    @keyframes logo-float {
-      0%, 100% { transform: translateY(0px); }
-      50%       { transform: translateY(-14px); }
-    }
-    /* 3-D depth shadow ring on the "floor" */
-    .hero-logo-shadow {
-      position: absolute; bottom: 12px; left: 50%;
-      transform: translateX(-50%);
-      width: 160px; height: 18px;
-      background: radial-gradient(ellipse, rgba(0,0,0,0.45) 0%, transparent 70%);
-      filter: blur(8px);
-      animation: shadow-breathe 5s ease-in-out infinite;
-      z-index: 1;
-    }
-    @keyframes shadow-breathe {
-      0%, 100% { opacity: 0.7; width: 160px; }
-      50%       { opacity: 0.35; width: 120px; }
     }
 
     .hero-tag {
@@ -1399,11 +1340,6 @@
       .nav-auth { display: none !important; }
       .hamburger { display: flex !important; margin-left: auto; z-index: 1001; position: relative; }
       .hero-in   { grid-template-columns: 1fr; }
-      .hero-logo-col { margin-top: 2rem; }
-      .hero-logo-scene { width: 220px; height: 220px; }
-      .hero-logo-img { width: 170px; }
-      .hero-logo-scene::before { width: 210px; height: 210px; }
-      .hero-logo-scene::after  { width: 140px; height: 140px; }
       .lp-in     { grid-template-columns: 1fr; }
       .discover-in { grid-template-columns: 1fr; gap: 2.5rem; }
       .enrol-in  { grid-template-columns: 1fr; gap: 2.5rem; }
@@ -1619,11 +1555,6 @@
     footer .foot-col a:hover{color:#FF6900;}
     footer .foot-btm a:hover{color:#fff;}
     footer .foot-top, footer .foot-trustpilot{border-color:rgba(255,255,255,0.14);}
-    /* 3. Mascot circle: room above it so the whole circle (and its float/glow) clears the fixed nav */
-    @media (max-width:860px){
-      .hero-logo-col{padding-top:28px;}
-      .hero-logo-scene{scroll-margin-top:84px;}
-    }
   </style>
 </head>
 <body style="background-color:#15191F;">
@@ -1711,13 +1642,6 @@
       </div>
     </div>
 
-    <div class="hero-logo-col">
-      <div class="hero-logo-scene">
-        <img src="Brand_assets/extracted/truscren-badge-round.png"
-             alt="TRUSCREN TECH HUB" class="hero-logo-img">
-        <div class="hero-logo-shadow"></div>
-      </div>
-    </div>
 
   </div>
 </section>
